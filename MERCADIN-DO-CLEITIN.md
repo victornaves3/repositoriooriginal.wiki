@@ -2,4 +2,10 @@
 <html lang="pt-br">
     <head>
         <meta charset="UTF-8>
-        <title>
+        <title>Produtos - MERCADIN DO CLEITIN</tittle>
+        <link rel="stylesheet" href="produtos.css">
+
+    </head>
+    <body>
+        <header>
+            <h1><img src="logo.png"><
