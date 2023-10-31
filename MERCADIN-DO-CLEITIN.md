@@ -8,4 +8,8 @@
     </head>
     <body>
         <header>
-            <h1><img src="logo.png"><
+            <h1><img src="logo.png"></h1>
+   
+            <ul>
+                <li>Home</li>
+                <li>
