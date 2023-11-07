@@ -12,4 +12,9 @@
    
             <ul>
                 <li>Home</li>
-                <li>
+                <li>Produtos</li>
+                <li>Contato</li>
+            </ul>
+        </header>
+    </body>
+</html>
